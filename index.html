@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLKKKSKKKNHEAD22 — DISCOGRAPHY</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #000000;
+      font-family: "Courier New", Courier, monospace;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Шапка в стиле YZY */
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(4px);
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      font-weight: bold;
+      z-index: 100;
+    }
+
+    header a {
+      color: #000;
+      text-decoration: none;
+    }
+
+    header a:hover {
+      opacity: 0.5;
+    }
+
+    /* Сетка релизов (как карточки вещей на yeezy.com) */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 60px 24px;
+      max-width: 1100px;
+      margin: 40px auto 100px;
+      padding: 0 24px;
+    }
+
+    @media (max-width: 680px) {
+      .grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+    }
+
+    .item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      text-decoration: none;
+      color: #000000;
+      group: true;
+    }
+
+    .cover-wrap {
+      width: 100%;
+      max-width: 420px;
+      aspect-ratio: 1 / 1;
+      background: #f7f7f7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 16px;
+      transition: transform 0.25s ease;
+    }
+
+    .item:hover .cover-wrap {
+      transform: scale(1.02);
+    }
+
+    .cover-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Заглушка, если картинка ещё не закинута в папку */
+    .cover-placeholder {
+      font-size: 11px;
+      color: #888;
+      padding: 20px;
+    }
+
+    .title {
+      font-size: 12px;
+      font-weight: bold;
+      line-height: 1.4;
+      max-width: 380px;
+    }
+
+    .meta {
+      font-size: 11px;
+      color: #666666;
+      margin-top: 4px;
+    }
+
+    .listen-tag {
+      margin-top: 8px;
+      font-size: 11px;
+      border-bottom: 1px solid #000;
+      padding-bottom: 1px;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .item:hover .listen-tag {
+      opacity: 1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 11px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>BLKKKSKKKNHEAD22</div>
+    <div><a href="https://soundcloud.com/thegoatofgoats1011" target="_blank">SOUNDCLOUD ↗</a></div>
+  </header>
+
+  <main class="grid">
+
+    <!-- АЛЬБОМ 1 -->
+    <a class="item" href="https://soundcloud.com/sets/lllbbbtttmmmiiiaaa" target="_blank">
+      <div class="cover-wrap">
+        <img src="cover1.jpg" alt="BLKKKSKKKNHEAD22's beats: lobotomia" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <div class="cover-placeholder" style="display:none;">[ ПОЛОЖИ ФАЙЛ cover1.jpg В ПАПКУ С САЙТОМ ]</div>
+      </div>
+      <div class="title">BLKKKSKKKNHEAD22'S BEATS: LOBOTOMIA</div>
+      <div class="meta">17.08.26 / 05:07</div>
+      <div class="listen-tag">LISTEN ON SOUNDCLOUD</div>
+    </a>
+
+    <!-- АЛЬБОМ 2 -->
+    <a class="item" href="https://soundcloud.com/sets/lllbbbtttmmmiiiaaa_dddlllxxx" target="_blank">
+      <div class="cover-wrap">
+        <img src="cover2.jpg" alt="BLKKKSKKKNHEAD22's beats: lobotomia (DELUXE)" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <div class="cover-placeholder" style="display:none;">[ ПОЛОЖИ ФАЙЛ cover2.jpg В ПАПКУ С САЙТОМ ]</div>
+      </div>
+      <div class="title">BLKKKSKKKNHEAD22'S BEATS: LOBOTOMIA (DELUXE)</div>
+      <div class="meta">12.09.26 / 15:36</div>
+      <div class="listen-tag">LISTEN ON SOUNDCLOUD</div>
+    </a>
+
+    <!-- АЛЬБОМ 3 -->
+    <a class="item" href="https://soundcloud.com/sets/fuckkk" target="_blank">
+      <div class="cover-wrap">
+        <img src="cover3.jpg" alt="fuck." onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <div class="cover-placeholder" style="display:none;">[ ПОЛОЖИ ФАЙЛ cover3.jpg В ПАПКУ С САЙТОМ ]</div>
+      </div>
+      <div class="title">FUCK.</div>
+      <div class="meta">26.10.26 / 11:13</div>
+      <div class="listen-tag">LISTEN ON SOUNDCLOUD</div>
+    </a>
+
+    <!-- АЛЬБОМ 4 -->
+    <a class="item" href="https://soundcloud.com/ebpi" target="_blank">
+      <div class="cover-wrap">
+        <img src="cover4.jpg" alt="blkkkskkknhead22 presents ебаный пиздец" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <div class="cover-placeholder" style="display:none;">[ ПОЛОЖИ ФАЙЛ cover4.jpg В ПАПКУ С САЙТОМ ]</div>
+      </div>
+      <div class="title">BLKKKSKKKNHEAD22 PRESENTS ЕБАНЫЙ ПИЗДЕЦ</div>
+      <div class="meta">23.11.26 / 14:14</div>
+      <div class="listen-tag">LISTEN ON SOUNDCLOUD</div>
+    </a>
+
+  </main>
+
+  <footer>
+    © 2026 fkkking lobotomia & blkkkskkknhead22 & dj орангутанг — ALL RIGHTS RESERVED
+  </footer>
+
+</body>
+</html>
