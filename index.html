@@ -217,17 +217,22 @@
   <footer>
     © 2026 fkkking lobotomia & <a href="https://t.me/thegoatofgoats1011" target="_blank">blkkkskkknhead22</a> & dj орангутанг — all rights reserved 
     <div style="color: #fff; user-select: text; margin-top: 20px;">
-  404 // NO MORE PARTIES IN LOBOTOMIA
+  ксюх сабаева, умри
 </div>
 
   </footer>
 
   <script>
   let keys = '';
+  let inverted = false;
+
   document.addEventListener('keydown', e => {
     keys += e.key.toLowerCase();
-    if (keys.includes('yeezus')) {
-      document.documentElement.style.filter = 'invert(1)';
+    if (keys.length > 20) keys = keys.slice(-20);
+
+    if (keys.includes('yeezus') || keys.includes('нууягы')) {
+      inverted = !inverted;
+      document.documentElement.style.filter = inverted ? 'invert(1)' : 'none';
       keys = '';
     }
   });
