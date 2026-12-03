@@ -254,19 +254,20 @@
     }
   });
 
-  let headerTaps = 0;
+    let headerTaps = 0;
   let headerTimer;
   document.querySelector('header').addEventListener('click', e => {
     if (e.target.tagName === 'A') return;
     headerTaps++;
     clearTimeout(headerTimer);
     if (headerTaps === 3) {
-      window.open('https://t.me/+-TOGpHGFz_8wNzBi', '_blank');
+      window.location.href = 'https://t.me/+-TOGpHGFz_8wNzBi';
       headerTaps = 0;
     } else {
       headerTimer = setTimeout(() => headerTaps = 0, 800);
     }
   });
+
 </script>
 
 
