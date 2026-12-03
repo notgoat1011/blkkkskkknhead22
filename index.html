@@ -226,17 +226,49 @@
   let keys = '';
   let inverted = false;
 
+  function toggleInvert() {
+    inverted = !inverted;
+    document.documentElement.style.filter = inverted ? 'invert(1)' : 'none';
+  }
+
   document.addEventListener('keydown', e => {
     keys += e.key.toLowerCase();
     if (keys.length > 20) keys = keys.slice(-20);
 
     if (keys.includes('yeezus') || keys.includes('нууягы')) {
-      inverted = !inverted;
-      document.documentElement.style.filter = inverted ? 'invert(1)' : 'none';
+      toggleInvert();
       keys = '';
     }
   });
+
+  let taps = 0;
+  let tapTimer;
+  document.querySelector('footer').addEventListener('click', () => {
+    taps++;
+    clearTimeout(tapTimer);
+    if (taps === 5) {
+      toggleInvert();
+      taps = 0;
+    } else {
+      tapTimer = setTimeout(() => taps = 0, 1000);
+    }
+  });
+
+  let headerTaps = 0;
+  let headerTimer;
+  document.querySelector('header').addEventListener('click', e => {
+    if (e.target.tagName === 'A') return;
+    headerTaps++;
+    clearTimeout(headerTimer);
+    if (headerTaps === 3) {
+      window.open('https://t.me/+-TOGpHGFz_8wNzBi', '_blank');
+      headerTaps = 0;
+    } else {
+      headerTimer = setTimeout(() => headerTaps = 0, 800);
+    }
+  });
 </script>
+
 
   <script>
   console.log('%c FKKKING LOBOTOMIA // BLKKKSKKKNHEAD22 ', 'background: #000; color: #fff; font-family: monospace; font-size: 14px; padding: 6px;');
